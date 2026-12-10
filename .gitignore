@@ -1,0 +1,29 @@
+# Material de terceiros (slides, enunciados): fica só no computador.
+# Exceção: o relatório do projeto final, que é trabalho do grupo.
+*.pdf
+!projeto-final-*.pdf
+*.png
+*.jpg
+*.jpeg
+aula-*-lista-exercicios.txt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# C
+*.o
+*.out
+*.exe
+a.out
+
+# Arquivos gerados ao rodar os programas
+recorde.txt
+vitorias.txt
+
+# Editores e sistema
+.vscode/
+.idea/
+.DS_Store
